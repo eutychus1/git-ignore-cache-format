@@ -1,0 +1,1 @@
+# git-ignore-cache-format
